@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "name": "Dr. Amina Muhammad",
+        "speciality": "Dermatology",
+        "available days": ["Mon", "Fri"]
+    },
+    {
+        "id": 2,
+        "name": "Dr. Khadija Hamza",
+        "speciality": "Gynecology",
+        "available days": ["Wed", "Thu"]
+    },
+    {
+        "id": 3,
+        "name": "Dr. Sarah Musa",
+        "speciality": "Cardiology",
+        "available days": ["Mon", "Wed"]
+    },
+    {
+        "id": 4,
+        "name": "Dr. Jamila Garba",
+        "speciality": "Neurology",
+        "available days": ["Wed", "Fri"]
+    },
+    {
+        "id": 5,
+        "name": "Dr. Peter Solomon",
+        "speciality": "Pediatrics",
+        "available days": ["Tue", "Wed"]
+    },
+    {
+        "id": 6,
+        "name": "Dr. Yusuf Shehu Aliyu",
+        "speciality": "Surgeon",
+        "available days": ["Mon", "Thu"]
+    },
+    {
+        "id": 7,
+        "name": "Dr. Hauwa Muhammad",
+        "speciality": "General practice",
+        "available days": ["Tue", "Fri"]
+    },
+    {
+        "id": 8,
+        "name": "Dr. Rabi'a Muhammad",
+        "speciality": "Dentistry",
+        "available days": ["Tue", "Thu"]
+    },
+    {
+        "id": 9,
+        "name": "Dr. Maryam Ahmad",
+        "speciality": "Ophthalmology",
+        "available days": ["Mon", "Tue"]
+    }
+]
